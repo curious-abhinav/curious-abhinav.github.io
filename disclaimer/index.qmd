@@ -1,1 +1,5 @@
+---
+title: "Disclaimer"
+---
+
 Opinions expressed on this Site are the author's own in his personal capacity. They do not reflect the views of Peak AI, UiPath or of any organisation, company or board he is associated with.

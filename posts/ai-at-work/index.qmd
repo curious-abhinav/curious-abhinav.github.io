@@ -3,7 +3,7 @@ title: "AI’s three stage revolution: Insights from the electrical revolution i
 description: "Delegating tasks to agents is a transitional state, we will redesign decision networks around the capabilities of humans and AI"
 date: "2025-05-06"
 categories: [AI, work, electricity, networks]
-image: "image.jpg"
+image: "factory_transformation.png"
 highlight-style: ayu-light
 ---
 
