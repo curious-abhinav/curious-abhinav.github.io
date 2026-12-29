@@ -1,5 +1,10 @@
 ---
 title: "Posts"
+description-meta: "Essays by Abhinav Singh on AI, work, and the history of technology."
+open-graph:
+  description: "Essays by Abhinav Singh on AI, work, and the history of technology."
+twitter-card:
+  description: "Essays by Abhinav Singh on AI, work, and the history of technology."
 listing: 
   contents: posts
   type: table

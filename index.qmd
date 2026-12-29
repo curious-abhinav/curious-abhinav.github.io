@@ -1,5 +1,11 @@
 ---
 title: "Abhinav Singh"
+description-meta: "Personal website of Abhinav Singh, who creates AI applications at Peak and writes about decision making, machine learning, and the history of science and technology."
+open-graph:
+  description: "Personal website of Abhinav Singh, who creates AI applications at Peak and writes about decision making, machine learning, and the history of science and technology."
+twitter-card:
+  description: "Personal website of Abhinav Singh, who creates AI applications at Peak and writes about decision making, machine learning, and the history of science and technology."
+image: profile.jpg
 about:
   template: trestles
   image: profile.jpg
@@ -17,4 +23,6 @@ about:
 ---
 
 Interested in decision making, machine learning, and history of science and technology. Create AI applications at [Peak](https://www.peak.ai). Mucked around with neural, urban and ecological complex systems in previous lives. 
+
+Latest writing: [AI’s three stage revolution: Insights from the electrical revolution in manufacturing](posts/ai-at-work/index.qmd). See [all posts](posts.qmd).
 

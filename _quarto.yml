@@ -3,12 +3,21 @@ project:
   output-dir: docs
   resources:
     - robots.txt
+  # Placeholder pages stay out of the public site (and Google) until they have
+  # content: delete the matching "!" line to publish one.
+  render:
+    - "*.qmd"
+    - "!notes.qmd"
+    - "!projects.qmd"
+  post-render: scripts/clean-urls.ts
 
 website:
   site-url: https://curious-abhinav.github.io
   title: "Abhinav Singh"
   page-footer:
-    left: "&copy; Abhinav Singh, 2025–. [Disclaimer](disclaimer)"
+    left: "&copy; Abhinav Singh, 2025–. [Disclaimer](/disclaimer/index.qmd)"
+  open-graph: true
+  twitter-card: true
   reader-mode: true
   navbar:
     background: light
@@ -46,6 +55,7 @@ format:
     monofont: Source Code Pro
     linkcolor: $maroon
     linestretch: 1.3
+    canonical-url: true
     toc: true
     toc-depth: 4
     toc-expand: true
